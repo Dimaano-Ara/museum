@@ -1,0 +1,47 @@
+AddDefaultCharset UTF-8
+
+# Serve GLB glTF binary files with correct MIME type
+AddType model/gltf-binary .glb
+
+# Allow cross-origin requests for 3D model files (used by A-Frame / AR.js)
+<IfModule mod_headers.c>
+    <FilesMatch "\.(glb|gltf)$">
+        Header set Access-Control-Allow-Origin "*"
+    </FilesMatch>
+</IfModule>
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase "/app-dev-hihi/"
+
+    # --------------------------------------------------
+    # Allow index.php
+    <Files "index.php">
+        Require all granted
+    </Files>
+
+    # --------------------------------------------------
+    # Allow access to public folder (CSS, JS, images)
+    RewriteCond %{REQUEST_URI} /public/
+    RewriteRule ^(.*)$ - [L]
+
+    # --------------------------------------------------
+    # Deny access to sensitive directories
+    RewriteCond %{REQUEST_URI} ^/app-dev-hihi/(app|scheme|console|runtime)/
+    RewriteRule ^(.*)$ - [F,L]
+
+    # --------------------------------------------------
+    # Deny access to sensitive files
+    <FilesMatch "\.(env|json|xml|log|md|lock|git|ini|bak|sql)$">
+        Require all denied
+    </FilesMatch>
+
+    # --------------------------------------------------
+    # Prevent directory browsing
+    Options -Indexes
+
+    # --------------------------------------------------
+    # Route all requests through index.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php/$1 [QSA,L]
+</IfModule>

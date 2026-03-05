@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calapan Heritage System - An AR and Smart QR-Driven Museum System</title>
+  
+  <!-- Design System CSS -->
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/components.css">
+  
+  <style>
+    /* Page-specific styles */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, rgba(40, 65, 57, 0.9) 0%, rgba(128, 144, 118, 0.9) 100%),
+                  url('https://images.unsplash.com/photo-1568480066039-e8c5ae880e44?w=1920&h=1080&fit=crop') center/cover;
+      text-align: center;
+      color: var(--color-off-white);
+      position: relative;
+    }
+    
+    .hero-content {
+      max-width: 800px;
+      padding: var(--space-2xl);
+    }
+    
+    .hero-subtitle {
+      font-size: var(--text-xl);
+      margin-bottom: var(--space-2xl);
+      opacity: 0.95;
+    }
+    
+    .hero-buttons {
+      display: flex;
+      gap: var(--space-md);
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    
+    .section {
+      padding: var(--space-4xl) 0;
+    }
+    
+    .section-title {
+      text-align: center;
+      margin-bottom: var(--space-2xl);
+    }
+    
+    .section-subtitle {
+      text-align: center;
+      font-size: var(--text-lg);
+      color: var(--color-text-secondary);
+      max-width: 700px;
+      margin: 0 auto var(--space-3xl);
+    }
+    
+    .artifact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: var(--space-xl);
+      margin-bottom: var(--space-2xl);
+    }
+    
+    .about-section {
+      background-color: var(--color-cream);
+    }
+    
+    .about-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-3xl);
+      align-items: center;
+    }
+    
+    .about-image {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--space-xl);
+    }
+    
+    .feature-card {
+      text-align: center;
+    }
+    
+    .feature-icon {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto var(--space-md);
+      background: linear-gradient(135deg, var(--color-egyptian-earth), var(--color-pale-gold));
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-off-white);
+      font-size: var(--text-3xl);
+    }
+    
+    .footer {
+      background-color: var(--color-noir);
+      color: var(--color-cream);
+      padding: var(--space-3xl) 0 var(--space-xl);
+    }
+    
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: var(--space-2xl);
+      margin-bottom: var(--space-xl);
+    }
+    
+    .footer-title {
+      color: var(--color-pale-gold);
+      font-family: var(--font-accent);
+      font-size: var(--text-xl);
+      margin-bottom: var(--space-md);
+    }
+    
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    
+    .footer-links li {
+      margin-bottom: var(--space-sm);
+    }
+    
+    .footer-links a {
+      color: var(--color-cream);
+      transition: color var(--transition-base);
+    }
+    
+    .footer-links a:hover {
+      color: var(--color-pale-gold);
+    }
+    
+    .footer-bottom {
+      text-align: center;
+      padding-top: var(--space-xl);
+      border-top: 1px solid rgba(248, 215, 148, 0.2);
+      font-size: var(--text-sm);
+      opacity: 0.8;
+    }
+    
+    @media (max-width: 768px) {
+      .hero {
+        min-height: 80vh;
+      }
+      
+      .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      
+      .about-content {
+        grid-template-columns: 1fr;
+      }
+      
+      .about-image {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="#" class="navbar-logo">Calapan Heritage</a>
+    <ul class="navbar-links">
+      <li><a href="#" class="navbar-link active">Home</a></li>
+      <li><a href="#artifacts" class="navbar-link">Artifacts</a></li>
+      <li><a href="#about" class="navbar-link">About</a></li>
+      <li><a href="#contact" class="navbar-link">Contact</a></li>
+      <li><a href="artifact-info.html" class="navbar-link">Scan QR</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="h1-hero">Experience History in a New Dimension</h1>
+      <p class="hero-subtitle">Explore Calapan City Museum's cultural heritage through augmented reality and smart QR-driven artifact discovery. Scan two QR codes: one for artifact information, another for AR navigation with "Locate Me" guidance.</p>
+      <div class="hero-buttons">
+        <a href="#artifacts" class="btn btn-primary">Explore Artifacts</a>
+        <a href="#about" class="btn btn-secondary">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Artifacts Section -->
+  <section id="artifacts" class="section">
+    <div class="container">
+      <h2 class="h2 section-title">Featured Artifacts</h2>
+      <p class="section-subtitle">
+        Discover our collection of historical treasures, each with its own unique story to tell
+      </p>
+      
+      <div class="artifact-grid">
+        <!-- Artifact Card 1 -->
+        <div class="artifact-card">
+          <img src="https://images.unsplash.com/photo-1565365387948-1c4497acae6b?w=400&h=300&fit=crop" 
+               alt="Ancient Pottery" 
+               class="artifact-card-image">
+          <div class="artifact-card-body">
+            <h3 class="artifact-card-title">Ancient Pottery</h3>
+            <p class="artifact-card-category">Pre-colonial Era</p>
+            <p class="artifact-card-date">Added: January 15, 2024</p>
+            <a href="artifact-info.html" class="btn btn-primary btn-sm">View Details</a>
+          </div>
+        </div>
+
+        <!-- Artifact Card 2 -->
+        <div class="artifact-card">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=400&h=300&fit=crop" 
+               alt="Traditional Textile" 
+               class="artifact-card-image">
+          <div class="artifact-card-body">
+            <h3 class="artifact-card-title">Traditional Textile</h3>
+            <p class="artifact-card-category">Spanish Colonial Period</p>
+            <p class="artifact-card-date">Added: February 3, 2024</p>
+            <a href="artifact-info.html" class="btn btn-primary btn-sm">View Details</a>
+          </div>
+        </div>
+
+        <!-- Artifact Card 3 -->
+        <div class="artifact-card">
+          <img src="https://images.unsplash.com/photo-1582637795881-a6961c52b66c?w=400&h=300&fit=crop" 
+               alt="Historical Document" 
+               class="artifact-card-image">
+          <div class="artifact-card-body">
+            <h3 class="artifact-card-title">Historical Document</h3>
+            <p class="artifact-card-category">American Period</p>
+            <p class="artifact-card-date">Added: March 10, 2024</p>
+            <a href="artifact-info.html" class="btn btn-primary btn-sm">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="about-content">
+        <div>
+          <h2 class="h2">About Calapan Heritage System</h2>
+          <p class="body-large">
+            The Calapan Heritage System revolutionizes the Museum of Calapan City through 
+            innovative QR code and Augmented Reality technology. The system features two 
+            distinct QR codes: one for accessing artifact information and another for 
+            AR-based navigation.
+          </p>
+          <p class="body">
+            Visitors can scan the Artifact Information QR code to view each artifact's name, 
+            description, and date of arrival. For navigation, scan the AR Navigation QR code 
+            and click "Locate Me" to activate camera-based directional guidance that helps 
+            you find specific exhibits or museum sections.
+          </p>
+          <p class="body">
+            For museum staff, the system includes a comprehensive inventory with a Remarks 
+            feature for daily checking of artifact conditions—tracking whether items are 
+            complete or missing to ensure proper preservation and monitoring.
+          </p>
+          <a href="#" class="btn btn-primary">Start Your Journey</a>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1563911302283-d2bc129e7570?w=800&h=600&fit=crop" 
+               alt="Museum Interior" 
+               class="about-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section">
+    <div class="container">
+      <h2 class="h2 section-title">Experience Features</h2>
+      <p class="section-subtitle">
+        Discover how technology enhances your museum visit
+      </p>
+      
+      <div class="feature-grid">
+        <div class="feature-card card">
+          <div class="feature-icon">📱</div>
+          <h3 class="h4">Two Smart QR Codes</h3>
+          <p class="body">Scan the Artifact Information QR to view details, or scan the AR Navigation QR to activate directional guidance.</p>
+        </div>
+
+        <div class="feature-card card">
+          <div class="feature-icon">🎯</div>
+          <h3 class="h4">"Locate Me" AR Navigation</h3>
+          <p class="body">Click "Locate Me" to enable camera-based AR that displays on-screen directional guides to find artifacts.</p>
+        </div>
+
+        <div class="feature-card card">
+          <div class="feature-icon">📚</div>
+          <h3 class="h4">Digital Inventory System</h3>
+          <p class="body">Museum staff can manage artifacts with add, edit, delete functions and daily Remarks tracking.</p>
+        </div>
+
+        <div class="feature-card card">
+          <div class="feature-icon">✅</div>
+          <h3 class="h4">Daily Remarks Feature</h3>
+          <p class="body">Track artifact status daily—mark as Complete or Missing for proper preservation and monitoring.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <h3 class="footer-title">Calapan Heritage</h3>
+          <p>An Augmented Reality and Smart QR-Driven Artifact Inventory and Museum Information System for the Museum of Calapan City.</p>
+          <p style="margin-top: 12px; font-size: 14px;">Promoting smart tourism and digital transformation in Calapan City.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Artifacts</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Visit</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#">Educational Programs</a></li>
+            <li><a href="#">Research</a></li>
+            <li><a href="#">Publications</a></li>
+            <li><a href="#">Support Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>Calapan City, Oriental Mindoro</li>
+            <li>Phone: (043) 288-xxxx</li>
+            <li>Email: info@calapanheritage.ph</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024-2025 Calapan Heritage System. All rights reserved. | A Capstone Project for Museum of Calapan City</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

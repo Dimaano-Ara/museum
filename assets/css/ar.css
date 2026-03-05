@@ -1,0 +1,114 @@
+/* assets/css/ar.css - Styles for AR UI overlays */
+
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Outfit', Arial, sans-serif;
+}
+
+/* Floating Ask AI button */
+.floating-btn {
+    position: fixed;
+    left: 20px;
+    bottom: 20px;
+    z-index: 9999;
+    background: linear-gradient(135deg, #a35628, #c77232);
+    color: #fff;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.floating-btn.show {
+    transform: translateY(0);
+}
+
+/* AI panel (centered box modal) */
+
+.ai-panel {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) scale(0.98);
+    width: 640px; /* narrower, more box-like */
+    height: 420px; /* explicit height to create a box */
+    max-width: 94%;
+    max-height: 86%;
+    background: rgba(255,255,255,0.98);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.16);
+    border: 1px solid #eee;
+    border-radius: 0; /* box shape */
+    z-index: 10000;
+    transition: opacity 220ms ease, transform 220ms ease;
+    opacity: 0;
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.ai-panel.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.ai-header {
+    padding: 18px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ai-header h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.close-btn {
+    background: transparent;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.ai-content {
+    padding: 16px;
+    overflow-y: auto;
+    flex: 1 1 auto;
+}
+
+.ai-actions {
+    padding: 12px;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: center;
+}
+
+.ai-actions .btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1a2d28, #2d4a40);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .ai-panel {
+        width: 92%;
+        max-height: 88%;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%) scale(0.98);
+    }
+    .floating-btn {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}

@@ -1,0 +1,3 @@
+@echo off
+echo Starting Development Servers...
+powershell -ExecutionPolicy Bypass -File "%~dp0start-dev.ps1"

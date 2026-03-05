@@ -1,0 +1,403 @@
+/* 
+ * Calapan Heritage System - Typography Styles
+ * Version 1.0
+ */
+
+/* ============================================
+   HEADING STYLES
+   ============================================ */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-tight);
+  color: var(--color-noir);
+  margin-bottom: var(--space-md);
+}
+
+h1 {
+  font-size: var(--text-5xl);
+  font-weight: var(--font-bold);
+  letter-spacing: var(--tracking-tight);
+}
+
+h2 {
+  font-size: var(--text-4xl);
+  letter-spacing: var(--tracking-tight);
+}
+
+h3 {
+  font-size: var(--text-3xl);
+  line-height: 1.4;
+}
+
+h4 {
+  font-family: var(--font-body);
+  font-size: var(--text-2xl);
+  line-height: 1.4;
+}
+
+h5 {
+  font-family: var(--font-body);
+  font-size: var(--text-xl);
+  line-height: var(--leading-normal);
+}
+
+h6 {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  line-height: var(--leading-normal);
+}
+
+/* ============================================
+   BODY TEXT
+   ============================================ */
+
+p {
+  margin-bottom: var(--space-md);
+  line-height: var(--leading-relaxed);
+}
+
+.lead {
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-primary);
+}
+
+.small {
+  font-size: var(--text-sm);
+}
+
+/* ============================================
+   TYPOGRAPHY UTILITY CLASSES
+   ============================================ */
+
+/* Hero Title */
+.h1-hero {
+  font-family: var(--font-display);
+  font-size: var(--text-6xl);
+  font-weight: var(--font-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tighter);
+  color: var(--color-noir);
+}
+
+/* Display Headings */
+.h1 {
+  font-family: var(--font-display);
+  font-size: var(--text-5xl);
+  font-weight: var(--font-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-noir);
+}
+
+.h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-4xl);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-noir);
+}
+
+.h3 {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: var(--font-semibold);
+  line-height: 1.4;
+  color: var(--color-noir);
+}
+
+.h4 {
+  font-family: var(--font-body);
+  font-size: var(--text-2xl);
+  font-weight: var(--font-semibold);
+  line-height: 1.4;
+  color: var(--color-noir);
+}
+
+/* Body Text Variants */
+.body-large {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-relaxed);
+}
+
+.body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-relaxed);
+}
+
+.body-small {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-relaxed);
+}
+
+.caption {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-normal);
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-text-secondary);
+}
+
+/* Interface Text */
+.button-text {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-wider);
+}
+
+.label {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  line-height: 1.4;
+  letter-spacing: var(--tracking-wide);
+  color: var(--color-text-primary);
+}
+
+.overline {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: var(--font-bold);
+  line-height: var(--leading-normal);
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+/* Accent Typography */
+.accent-title {
+  font-family: var(--font-accent);
+  font-size: var(--text-4xl);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-snug);
+  color: var(--color-egyptian-earth);
+}
+
+.accent-subtitle {
+  font-family: var(--font-accent);
+  font-size: var(--text-xl);
+  font-weight: var(--font-normal);
+  line-height: 1.4;
+  color: var(--color-caramel);
+}
+
+/* ============================================
+   TEXT COLORS
+   ============================================ */
+
+.text-primary {
+  color: var(--color-text-primary);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.text-inverse {
+  color: var(--color-text-inverse);
+}
+
+.text-emerald {
+  color: var(--color-emerald-green);
+}
+
+.text-gold {
+  color: var(--color-pale-gold);
+}
+
+.text-earth {
+  color: var(--color-egyptian-earth);
+}
+
+.text-noir {
+  color: var(--color-noir);
+}
+
+/* ============================================
+   TEXT ALIGNMENT
+   ============================================ */
+
+.text-left {
+  text-align: left;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+/* ============================================
+   TEXT TRANSFORMS
+   ============================================ */
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.lowercase {
+  text-transform: lowercase;
+}
+
+.capitalize {
+  text-transform: capitalize;
+}
+
+/* ============================================
+   FONT WEIGHTS
+   ============================================ */
+
+.font-light {
+  font-weight: var(--font-light);
+}
+
+.font-normal {
+  font-weight: var(--font-normal);
+}
+
+.font-medium {
+  font-weight: var(--font-medium);
+}
+
+.font-semibold {
+  font-weight: var(--font-semibold);
+}
+
+.font-bold {
+  font-weight: var(--font-bold);
+}
+
+/* ============================================
+   LINKS
+   ============================================ */
+
+a {
+  color: var(--color-egyptian-earth);
+  text-decoration: none;
+  transition: color var(--transition-base) var(--ease-in-out);
+}
+
+a:hover {
+  color: var(--color-caramel);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-pale-gold);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ============================================
+   LISTS
+   ============================================ */
+
+ul, ol {
+  margin-bottom: var(--space-md);
+  padding-left: var(--space-xl);
+}
+
+li {
+  margin-bottom: var(--space-sm);
+  line-height: var(--leading-relaxed);
+}
+
+ul ul, ol ol, ul ol, ol ul {
+  margin-top: var(--space-sm);
+  margin-bottom: 0;
+}
+
+/* ============================================
+   BLOCKQUOTES
+   ============================================ */
+
+blockquote {
+  margin: var(--space-xl) 0;
+  padding-left: var(--space-xl);
+  border-left: 4px solid var(--color-gold-medium);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-style: italic;
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-secondary);
+}
+
+blockquote cite {
+  display: block;
+  margin-top: var(--space-md);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-style: normal;
+  font-weight: var(--font-medium);
+  color: var(--color-text-primary);
+}
+
+/* ============================================
+   CODE & PRE
+   ============================================ */
+
+code {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9em;
+  padding: 2px 6px;
+  background-color: var(--color-light-gray);
+  border-radius: var(--radius-sm);
+  color: var(--color-caramel);
+}
+
+pre {
+  margin-bottom: var(--space-md);
+  padding: var(--space-md);
+  background-color: var(--color-noir);
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+}
+
+pre code {
+  padding: 0;
+  background-color: transparent;
+  color: var(--color-pale-gold);
+}
+
+/* ============================================
+   RESPONSIVE TYPOGRAPHY
+   ============================================ */
+
+@media (max-width: 768px) {
+  .h1-hero {
+    font-size: var(--text-5xl);
+  }
+  
+  h1, .h1 {
+    font-size: var(--text-4xl);
+  }
+  
+  h2, .h2 {
+    font-size: var(--text-3xl);
+  }
+  
+  h3, .h3 {
+    font-size: var(--text-2xl);
+  }
+  
+  .accent-title {
+    font-size: var(--text-3xl);
+  }
+  
+  blockquote {
+    padding-left: var(--space-lg);
+  }
+}

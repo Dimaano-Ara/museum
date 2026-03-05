@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artifact Details - Calapan Heritage System</title>
+  
+  <!-- Design System CSS -->
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/typography.css">
+  <link rel="stylesheet" href="../css/components.css">
+  
+  <style>
+    .artifact-detail-page {
+      padding: var(--space-3xl) 0;
+    }
+    
+    .artifact-main {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-3xl);
+      margin-bottom: var(--space-3xl);
+    }
+    
+    .artifact-image-container {
+      position: sticky;
+      top: 96px;
+      height: fit-content;
+    }
+    
+    .artifact-main-image {
+      width: 100%;
+      height: 600px;
+      object-fit: cover;
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-lg);
+      margin-bottom: var(--space-md);
+    }
+    
+    .artifact-thumbnails {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--space-sm);
+    }
+    
+    .artifact-thumbnail {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      transition: all var(--transition-base);
+      border: 2px solid transparent;
+    }
+    
+    .artifact-thumbnail:hover,
+    .artifact-thumbnail.active {
+      border-color: var(--color-egyptian-earth);
+      transform: scale(1.05);
+    }
+    
+    .artifact-info {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xl);
+    }
+    
+    .artifact-header {
+      padding-bottom: var(--space-lg);
+      border-bottom: 2px solid var(--color-light-gray);
+    }
+    
+    .artifact-title {
+      margin-bottom: var(--space-sm);
+    }
+    
+    .artifact-meta {
+      display: flex;
+      gap: var(--space-md);
+      flex-wrap: wrap;
+      margin-bottom: var(--space-md);
+    }
+    
+    .artifact-actions {
+      display: flex;
+      gap: var(--space-md);
+      flex-wrap: wrap;
+    }
+    
+    .metadata-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--space-lg);
+    }
+    
+    .metadata-item {
+      padding: var(--space-md);
+      background-color: var(--color-cream);
+      border-radius: var(--radius-md);
+    }
+    
+    .metadata-label {
+      font-size: var(--text-sm);
+      font-weight: var(--font-semibold);
+      color: var(--color-text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: var(--space-xs);
+    }
+    
+    .metadata-value {
+      font-size: var(--text-base);
+      font-weight: var(--font-medium);
+      color: var(--color-noir);
+    }
+    
+    .description-section {
+      line-height: var(--leading-relaxed);
+    }
+    
+    .qr-scan-section {
+      background: linear-gradient(135deg, var(--color-emerald-green), var(--color-wasabi));
+      padding: var(--space-2xl);
+      border-radius: var(--radius-xl);
+      color: var(--color-off-white);
+      text-align: center;
+    }
+    
+    .qr-scan-section .text-gold {
+      color: var(--color-pale-gold);
+    }
+    
+    .qr-code {
+      width: 200px;
+      height: 200px;
+      background-color: var(--color-off-white);
+      border-radius: var(--radius-md);
+      margin: var(--space-lg) auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: var(--text-sm);
+      color: var(--color-text-secondary);
+    }
+    
+    .related-section {
+      padding: var(--space-3xl) 0;
+      background-color: var(--color-cream);
+    }
+    
+    .related-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--space-xl);
+    }
+    
+    @media (max-width: 1024px) {
+      .artifact-main {
+        grid-template-columns: 1fr;
+      }
+      
+      .artifact-image-container {
+        position: static;
+      }
+      
+      .artifact-main-image {
+        height: 400px;
+      }
+      
+      .metadata-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body data-artifact-id="1">
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="landing-page.html" class="navbar-logo">Calapan Heritage</a>
+    <ul class="navbar-links">
+      <li><a href="landing-page.html" class="navbar-link">Home</a></li>
+      <li><a href="#" class="navbar-link active">Artifacts</a></li>
+      <li><a href="#" class="navbar-link">About</a></li>
+      <li><a href="#" class="navbar-link">Contact</a></li>
+      <li><a href="dashboard.html" class="navbar-link">Admin</a></li>
+    </ul>
+  </nav>
+
+  <!-- Artifact Detail Page -->
+  <main class="artifact-detail-page">
+    <div class="container">
+      <div class="artifact-main">
+        <!-- Image Section -->
+        <div class="artifact-image-container">
+          <img src="https://images.unsplash.com/photo-1565365387948-1c4497acae6b?w=800&h=800&fit=crop" 
+               alt="Ancient Pottery Collection" 
+               class="artifact-main-image">
+          
+          <div class="artifact-thumbnails">
+            <img src="https://images.unsplash.com/photo-1565365387948-1c4497acae6b?w=200&h=200&fit=crop" 
+                 alt="View 1" 
+                 class="artifact-thumbnail active">
+            <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=200&h=200&fit=crop" 
+                 alt="View 2" 
+                 class="artifact-thumbnail">
+            <img src="https://images.unsplash.com/photo-1582582621959-48d27397dc69?w=200&h=200&fit=crop" 
+                 alt="View 3" 
+                 class="artifact-thumbnail">
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=200&h=200&fit=crop" 
+                 alt="View 4" 
+                 class="artifact-thumbnail">
+          </div>
+        </div>
+
+        <!-- Information Section -->
+        <div class="artifact-info">
+          <!-- Header -->
+          <div class="artifact-header">
+            <h1 class="artifact-title h1">Ancient Pottery Collection</h1>
+            
+            <div class="artifact-meta">
+              <span class="badge badge-complete">Complete</span>
+              <span class="badge badge-new">Featured</span>
+            </div>
+            
+            <p class="body-large">
+              A remarkable collection of pre-colonial pottery showcasing the advanced ceramic 
+              techniques and artistic sensibilities of early Calapan settlers.
+            </p>
+            
+            <div class="artifact-actions">
+              <button class="btn btn-primary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                Locate Me (AR Navigation)
+              </button>
+              <button class="btn btn-secondary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Download Info
+              </button>
+              <button class="btn btn-ghost">Share</button>
+            </div>
+          </div>
+
+          <!-- Metadata -->
+          <div>
+            <h3 class="h4">Artifact Details</h3>
+            <div class="metadata-grid">
+              <div class="metadata-item">
+                <div class="metadata-label">Period</div>
+                <div class="metadata-value">Pre-colonial Era (10th-16th Century)</div>
+              </div>
+              
+              <div class="metadata-item">
+                <div class="metadata-label">Material</div>
+                <div class="metadata-value">Terracotta Clay</div>
+              </div>
+              
+              <div class="metadata-item">
+                <div class="metadata-label">Origin</div>
+                <div class="metadata-value">Calapan City, Oriental Mindoro</div>
+              </div>
+              
+              <div class="metadata-item">
+                <div class="metadata-label">Condition</div>
+                <div class="metadata-value">Excellent</div>
+              </div>
+              
+              <div class="metadata-item">
+                <div class="metadata-label">Acquisition Date</div>
+                <div class="metadata-value">January 15, 2024</div>
+              </div>
+              
+              <div class="metadata-item">
+                <div class="metadata-label">Category</div>
+                <div class="metadata-value">Ceramic Arts</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Description -->
+          <div class="info-card">
+            <div class="info-card-header">
+              <h3 class="info-card-title">Historical Context</h3>
+            </div>
+            <div class="info-card-content description-section">
+              <p>
+                This collection represents the sophisticated ceramic traditions of pre-colonial 
+                Calapan communities. The pottery pieces demonstrate advanced knowledge of clay 
+                preparation, firing techniques, and decorative artistry that was typical of 
+                early Filipino settlements.
+              </p>
+              <p>
+                Archaeological evidence suggests these vessels were used for various purposes, 
+                including food storage, water collection, and ceremonial rituals. The intricate 
+                geometric patterns found on many pieces may have held cultural or spiritual 
+                significance.
+              </p>
+              <p>
+                The discovery of these artifacts provides valuable insights into the daily life, 
+                trade networks, and artistic achievements of Calapan's early inhabitants, 
+                contributing significantly to our understanding of pre-colonial Filipino culture.
+              </p>
+            </div>
+          </div>
+
+          <!-- AI Assistant Panel -->
+          <div class="info-card" style="margin-top:16px;">
+            <div class="info-card-header">
+              <h3 class="info-card-title">AI Assistant (Simplified)</h3>
+            </div>
+            <div class="info-card-content" id="ai-assistant-panel">
+              <div class="assistant-loading">AI assistant not loaded.</div>
+            </div>
+          </div>
+
+          <!-- QR Code Section -->
+          <div class="qr-scan-section">
+            <h3 class="h3 text-gold">Two QR Codes Available</h3>
+            <div class="qr-code">
+              <span>Artifact Info QR</span>
+            </div>
+            <p><strong>QR Code 1:</strong> Scan to view artifact name, description, and date of arrival</p>
+            <div class="qr-code">
+              <span>AR Navigation QR</span>
+            </div>
+            <p><strong>QR Code 2:</strong> Scan and click "Locate Me" to enable AR navigation with on-screen directional guides</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Related Artifacts Section -->
+  <section class="related-section">
+    <div class="container">
+      <h2 class="h2 section-title">Related Artifacts</h2>
+      
+      <div class="related-grid">
+        <!-- Related Card 1 -->
+        <div class="artifact-card">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=400&h=300&fit=crop" 
+               alt="Traditional Textile" 
+               class="artifact-card-image">
+          <div class="artifact-card-body">
+            <h3 class="artifact-card-title">Traditional Textile</h3>
+            <p class="artifact-card-category">Spanish Colonial Period</p>
+            <p class="artifact-card-date">Added: February 3, 2024</p>
+            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+          </div>
+        </div>
+
+        <!-- Related Card 2 -->
+        <div class="artifact-card">
+          <img src="https://images.unsplash.com/photo-1582637795881-a6961c52b66c?w=400&h=300&fit=crop" 
+               alt="Historical Document" 
+               class="artifact-card-image">
+          <div class="artifact-card-body">
+            <h3 class="artifact-card-title">Historical Document</h3>
+            <p class="artifact-card-category">American Period</p>
+            <p class="artifact-card-date">Added: March 10, 2024</p>
+            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+          </div>
+        </div>
+
+        <!-- Related Card 3 -->
+        <div class="artifact-card">
+          <img src="https://images.unsplash.com/photo-1565365387948-1c4497acae6b?w=400&h=300&fit=crop" 
+               alt="Bronze Figurine" 
+               class="artifact-card-image">
+          <div class="artifact-card-body">
+            <h3 class="artifact-card-title">Bronze Figurine</h3>
+            <p class="artifact-card-category">Pre-colonial Era</p>
+            <p class="artifact-card-date">Added: April 5, 2024</p>
+            <a href="#" class="btn btn-primary btn-sm">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2024 Calapan Heritage System. All rights reserved. | A Capstone Project</p>
+      </div>
+    </div>
+  </footer>
+    <script type="module">
+      import { attachAssistantToElement } from '../../js/ai_assistant_integration.js';
+      (function () {
+        const panel = document.getElementById('ai-assistant-panel');
+        const artifactId = document.body.dataset.artifactId || '1';
+        if (panel) {
+          attachAssistantToElement(artifactId, panel, { baseUrl: 'http://localhost:8000' });
+        }
+      })();
+    </script>
+</body>
+</html>

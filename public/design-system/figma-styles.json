@@ -1,0 +1,412 @@
+{
+  "designSystem": {
+    "name": "Calapan Heritage System",
+    "version": "1.0",
+    "description": "AR & Smart QR-Driven Artifact Inventory and Museum Information System",
+    "theme": "Heritage meets Modern Technology",
+    "keywords": ["Timeless", "Smart", "Minimalist", "Cultural", "Interactive"]
+  },
+  
+  "colors": {
+    "primary": {
+      "emeraldGreen": {
+        "hex": "#284139",
+        "rgb": "40, 65, 57",
+        "hsl": "161, 24%, 21%",
+        "usage": "Headers, navigation bars, primary buttons, important actions"
+      },
+      "wasabi": {
+        "hex": "#809076",
+        "rgb": "128, 144, 118",
+        "hsl": "97, 10%, 51%",
+        "usage": "Backgrounds, hover effects, info cards, subtle sections"
+      }
+    },
+    
+    "accent": {
+      "paleGold": {
+        "hex": "#F8D794",
+        "rgb": "248, 215, 148",
+        "hsl": "40, 87%, 78%",
+        "usage": "Highlights, typography accents, icons, success states"
+      },
+      "goldMedium": {
+        "hex": "#E0B873",
+        "rgb": "224, 184, 115",
+        "hsl": "38, 62%, 66%",
+        "usage": "Secondary highlights, borders"
+      },
+      "egyptianEarth": {
+        "hex": "#BB6830",
+        "rgb": "187, 104, 48",
+        "hsl": "24, 59%, 46%",
+        "usage": "CTA buttons, card headers, dividers, important actions"
+      },
+      "caramel": {
+        "hex": "#8F6336",
+        "rgb": "143, 99, 54",
+        "hsl": "30, 45%, 39%",
+        "usage": "Darker accent, active states"
+      }
+    },
+    
+    "neutral": {
+      "noir": {
+        "hex": "#111A19",
+        "rgb": "17, 26, 25",
+        "hsl": "173, 21%, 8%",
+        "usage": "Dark backgrounds, overlays, footers, primary text"
+      },
+      "cream": {
+        "hex": "#FAF8F3",
+        "rgb": "250, 248, 243",
+        "usage": "Main light background, section backgrounds"
+      },
+      "offWhite": {
+        "hex": "#FFFFFF",
+        "rgb": "255, 255, 255",
+        "usage": "Card backgrounds, form inputs"
+      },
+      "lightGray": {
+        "hex": "#E8E6E1",
+        "rgb": "232, 230, 225",
+        "usage": "Borders, dividers, disabled states"
+      },
+      "mediumGray": {
+        "hex": "#A8A39D",
+        "rgb": "168, 163, 157",
+        "usage": "Secondary text, placeholders"
+      },
+      "darkGray": {
+        "hex": "#4A4945",
+        "rgb": "74, 73, 69",
+        "usage": "Body text, labels"
+      }
+    },
+    
+    "gradients": {
+      "heritageGradient": "linear-gradient(135deg, #284139 0%, #809076 100%)",
+      "sunsetHeritage": "linear-gradient(135deg, #BB6830 0%, #F8D794 100%)",
+      "darkElegance": "linear-gradient(180deg, #111A19 0%, #284139 100%)",
+      "softMuseum": "linear-gradient(135deg, #FAF8F3 0%, #E0B873 50%, #809076 100%)"
+    }
+  },
+  
+  "typography": {
+    "fontFamilies": {
+      "display": {
+        "name": "Playfair Display",
+        "weights": [400, 600, 700],
+        "googleFonts": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap",
+        "usage": "Main headings, hero titles, page headers"
+      },
+      "body": {
+        "name": "Outfit",
+        "weights": [300, 400, 500, 600, 700],
+        "googleFonts": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap",
+        "usage": "Body text, UI elements, navigation, forms"
+      },
+      "accent": {
+        "name": "Cinzel",
+        "weights": [400, 600, 700],
+        "googleFonts": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap",
+        "usage": "Logo, special headings, cultural emphasis"
+      }
+    },
+    
+    "scale": {
+      "h1Hero": {
+        "desktop": "64px",
+        "mobile": "40px",
+        "lineHeight": "120%",
+        "fontFamily": "Playfair Display",
+        "fontWeight": 700,
+        "letterSpacing": "-2%"
+      },
+      "h1": {
+        "desktop": "48px",
+        "mobile": "32px",
+        "lineHeight": "120%",
+        "fontFamily": "Playfair Display",
+        "fontWeight": 700,
+        "letterSpacing": "-1%"
+      },
+      "h2": {
+        "desktop": "36px",
+        "mobile": "28px",
+        "lineHeight": "130%",
+        "fontFamily": "Playfair Display",
+        "fontWeight": 600,
+        "letterSpacing": "-1%"
+      },
+      "h3": {
+        "desktop": "28px",
+        "mobile": "24px",
+        "lineHeight": "140%",
+        "fontFamily": "Playfair Display",
+        "fontWeight": 600
+      },
+      "h4": {
+        "size": "24px",
+        "lineHeight": "140%",
+        "fontFamily": "Outfit",
+        "fontWeight": 600
+      },
+      "bodyLarge": {
+        "size": "18px",
+        "lineHeight": "160%",
+        "fontFamily": "Outfit",
+        "fontWeight": 400
+      },
+      "body": {
+        "size": "16px",
+        "lineHeight": "160%",
+        "fontFamily": "Outfit",
+        "fontWeight": 400
+      },
+      "bodySmall": {
+        "size": "14px",
+        "lineHeight": "160%",
+        "fontFamily": "Outfit",
+        "fontWeight": 400
+      },
+      "caption": {
+        "size": "12px",
+        "lineHeight": "150%",
+        "fontFamily": "Outfit",
+        "fontWeight": 400,
+        "letterSpacing": "1%"
+      },
+      "button": {
+        "size": "16px",
+        "lineHeight": "120%",
+        "fontFamily": "Outfit",
+        "fontWeight": 600,
+        "letterSpacing": "2%"
+      },
+      "label": {
+        "size": "14px",
+        "lineHeight": "140%",
+        "fontFamily": "Outfit",
+        "fontWeight": 500,
+        "letterSpacing": "1%"
+      },
+      "overline": {
+        "size": "12px",
+        "lineHeight": "150%",
+        "fontFamily": "Outfit",
+        "fontWeight": 700,
+        "letterSpacing": "10%",
+        "textTransform": "uppercase"
+      }
+    }
+  },
+  
+  "spacing": {
+    "scale": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "16px",
+      "lg": "24px",
+      "xl": "32px",
+      "2xl": "48px",
+      "3xl": "64px",
+      "4xl": "96px"
+    },
+    "usage": {
+      "componentPadding": "24px",
+      "sectionPadding": "96px (desktop), 64px (mobile)",
+      "cardGap": "24px",
+      "formFieldGap": "20px"
+    }
+  },
+  
+  "borderRadius": {
+    "sm": "8px",
+    "md": "12px",
+    "lg": "16px",
+    "xl": "20px",
+    "2xl": "24px",
+    "full": "9999px"
+  },
+  
+  "shadows": {
+    "sm": "0 1px 2px rgba(0, 0, 0, 0.05)",
+    "md": "0 4px 6px rgba(0, 0, 0, 0.07)",
+    "lg": "0 10px 15px rgba(0, 0, 0, 0.1)",
+    "xl": "0 20px 25px rgba(0, 0, 0, 0.15)",
+    "2xl": "0 25px 50px rgba(0, 0, 0, 0.25)",
+    "heritage": "0 4px 16px rgba(187, 104, 48, 0.15)",
+    "heritageLg": "0 10px 30px rgba(187, 104, 48, 0.2)",
+    "dark": "0 4px 16px rgba(17, 26, 25, 0.3)"
+  },
+  
+  "components": {
+    "buttons": {
+      "primary": {
+        "background": "#BB6830",
+        "color": "#FFFFFF",
+        "padding": "16px 32px",
+        "borderRadius": "24px",
+        "fontSize": "16px",
+        "fontWeight": 600,
+        "shadow": "heritage"
+      },
+      "secondary": {
+        "background": "transparent",
+        "color": "#284139",
+        "border": "2px solid #284139",
+        "padding": "14px 30px",
+        "borderRadius": "24px"
+      },
+      "icon": {
+        "size": "48px",
+        "background": "rgba(248, 215, 148, 0.5)",
+        "borderRadius": "50%"
+      }
+    },
+    
+    "cards": {
+      "artifact": {
+        "background": "#FFFFFF",
+        "borderRadius": "16px",
+        "padding": "24px",
+        "border": "1px solid #E8E6E1",
+        "shadow": "md"
+      },
+      "stats": {
+        "background": "linear-gradient(135deg, #284139, #809076)",
+        "borderRadius": "20px",
+        "padding": "32px",
+        "color": "#FFFFFF",
+        "shadow": "0 6px 20px rgba(40, 65, 57, 0.25)"
+      },
+      "info": {
+        "background": "#FAF8F3",
+        "borderRadius": "16px",
+        "padding": "32px",
+        "borderLeft": "4px solid #E0B873"
+      }
+    },
+    
+    "navigation": {
+      "topBar": {
+        "background": "#284139",
+        "height": "72px",
+        "padding": "0 48px"
+      },
+      "sidebar": {
+        "background": "#111A19",
+        "width": "280px",
+        "padding": "32px 24px"
+      }
+    },
+    
+    "forms": {
+      "input": {
+        "background": "#FFFFFF",
+        "border": "1px solid #E8E6E1",
+        "borderRadius": "12px",
+        "padding": "14px 16px",
+        "fontSize": "16px"
+      }
+    }
+  },
+  
+  "breakpoints": {
+    "xs": "375px",
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "2xl": "1440px"
+  },
+  
+  "grid": {
+    "columns": 12,
+    "gutter": {
+      "desktop": "24px",
+      "mobile": "16px"
+    },
+    "margin": {
+      "desktop": "48px",
+      "mobile": "24px"
+    },
+    "maxWidth": "1440px"
+  },
+  
+  "animations": {
+    "duration": {
+      "fast": "150ms",
+      "base": "300ms",
+      "slow": "500ms"
+    },
+    "easing": {
+      "in": "cubic-bezier(0.4, 0, 1, 1)",
+      "out": "cubic-bezier(0, 0, 0.2, 1)",
+      "inOut": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "spring": "cubic-bezier(0.68, -0.55, 0.265, 1.55)"
+    }
+  },
+  
+  "pages": {
+    "visitor": {
+      "landing": {
+        "sections": ["Hero", "Featured Artifacts", "About", "Features", "Footer"],
+        "heroHeight": "100vh",
+        "gridLayout": "repeat(auto-fit, minmax(300px, 1fr))"
+      },
+      "artifactInfo": {
+        "layout": "2-column grid (image + info)",
+        "sections": ["Navigation", "Main Content", "Related Artifacts", "Footer"]
+      },
+      "qrScan": {
+        "features": ["Camera preview", "AR navigation overlay", "Scan result display"]
+      }
+    },
+    "admin": {
+      "dashboard": {
+        "layout": "Sidebar + Main Content",
+        "sections": ["Stats Cards", "Quick Actions", "Charts", "Recent Activity", "Data Tables"],
+        "sidebarWidth": "280px"
+      },
+      "artifactManagement": {
+        "features": ["Data table", "Add/Edit forms", "Filter/Search", "Bulk actions"]
+      },
+      "reports": {
+        "features": ["Export PDF", "Date filters", "Chart visualizations"]
+      }
+    }
+  },
+  
+  "icons": {
+    "recommended": ["Lucide Icons", "Feather Icons", "Phosphor Icons"],
+    "style": "Line icons, 2px stroke weight",
+    "sizes": {
+      "sm": "16px",
+      "md": "20px",
+      "lg": "24px",
+      "xl": "32px"
+    }
+  },
+  
+  "accessibility": {
+    "contrastRatios": {
+      "whiteOnEmeraldGreen": "8.2:1 (AAA)",
+      "whiteOnEgyptianEarth": "4.8:1 (AA)",
+      "darkGrayOnCream": "8.5:1 (AAA)"
+    },
+    "focusStates": "2px solid outline with 2px offset",
+    "minTouchTarget": "44px × 44px"
+  },
+  
+  "figmaPlugins": {
+    "recommended": [
+      "Iconify - Icon library",
+      "Unsplash - Image placeholders",
+      "Lorem Ipsum - Text content",
+      "Color Shades - Color variations",
+      "Auto Layout Tricks - Advanced layouts"
+    ]
+  }
+}
